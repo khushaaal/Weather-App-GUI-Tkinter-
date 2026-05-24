@@ -1,6 +1,6 @@
 # 🌦️ Weather App using Tkinter
 
-A simple Weather App built with Python and Tkinter GUI that shows real-time weather information for any city.
+The Weather App is a simple and user-friendly desktop application built using Python and Tkinter that provides real-time weather information for any city entered by the user. It fetches live weather data using a weather API and displays key details in an easy-to-read graphical interface.
 
 ---
 
@@ -13,14 +13,14 @@ A simple Weather App built with Python and Tkinter GUI that shows real-time weat
   - Weather Condition
   - Humidity
   - Wind Speed
-- Beginner-friendly project
+- Real-time weather updates using API integration
 
 ---
 
 ## 🛠️ Technologies Used
 
 - Python
-- Tkinter
+- Tkinter(GUI)
 - Requests
 - OpenWeatherMap API
 
@@ -100,13 +100,16 @@ Wind Speed: 3.5 m/s
 
 ## 📸 Screenshot
 
-c:\Users\Dell\Documents\Downloads\project 3 main.PNG
+<img width="1600" height="860" alt="project 3 main" src="https://github.com/user-attachments/assets/9dd67f7c-829e-4ae5-9228-4486451f035a" />
 
-Example:
 
-```
-c:\Users\Dell\Documents\Downloads\project 3-b.PNG
-```
+GUI:
+
+
+<img width="402" height="382" alt="project 3-b" src="https://github.com/user-attachments/assets/955d6ad7-785f-4143-b261-7275d1b6de50" />
+
+
+
 
 ---
 
@@ -114,7 +117,7 @@ c:\Users\Dell\Documents\Downloads\project 3-b.PNG
 
 - Add weather icons
 - Add dark mode
-- Add 5-day forecast
+- Add 7-day forecast
 - Improve UI design
 
 
@@ -122,4 +125,4 @@ c:\Users\Dell\Documents\Downloads\project 3-b.PNG
 
 ## 👨‍💻 Author
 
-Made with Python and Tkinter.
+Khushal
