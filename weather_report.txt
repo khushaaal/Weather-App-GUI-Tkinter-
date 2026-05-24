@@ -1,0 +1,5 @@
+City: Delhi,IN
+Temperature: 37.05°C
+Humidity: 19%
+Weather: haze
+Wind Speed: 4.12m/s
